@@ -2,6 +2,8 @@
 
 We will connect EC2 Instances using Session Manager. These steps are only for testing/evaluation purposes. Please use the least privileged permissions/roles.
 
+![connect azure ad user overview](https://user-images.githubusercontent.com/15927349/208233404-38a83016-82c1-4e8c-8a51-196166bfdc63.png)
+
 ## Prerequisite
 
 ### Configured Enterprise Application & Assigned Related IAM Role to Azure AD Users
